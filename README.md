@@ -1,6 +1,34 @@
+<div align="center">
+
 # GeneralaPoWa
 
-La Generala de SeBaPoWa, con mesa 3D, contra la PC o con amigos por internet. Para Windows.
+**La Generala de SeBaPoWa, con mesa 3D.**<br>
+Contra la PC o con amigos por internet.
+
+### [⬇️ Bajar el juego para Windows](https://github.com/sebapowa/GeneralaPoWa/releases/latest/download/GeneralaPoWa.exe)
+
+Gratis · un solo archivo · se instala y se actualiza solo
+
+<img src="capturas/gran_casino.jpg" alt="Los dados recién tirados en la mesa del Gran Casino, con la planilla al costado" width="100%">
+
+</div>
+
+## Elegí la mesa y tirá
+
+<table>
+<tr>
+<td width="50%"><img src="capturas/calabozo.jpg" alt="La mesa Calabozo, con velas y calaveras"><br><b>Calabozo</b></td>
+<td width="50%"><img src="capturas/callejon.jpg" alt="La mesa Callejón, con neones y grafitis"><br><b>Callejón</b></td>
+</tr>
+<tr>
+<td width="50%"><img src="capturas/halloween.jpg" alt="La mesa Noche de brujas, con calabazas"><br><b>Noche de brujas</b></td>
+<td width="50%"><img src="capturas/boca.jpg" alt="La mesa Bombonerita, una cancha con tribunas azules y amarillas"><br><b>Bombonerita</b></td>
+</tr>
+<tr>
+<td width="50%"><img src="capturas/live.jpg" alt="GeneralaLIVE: tres jugadores tiran a la vez, cada uno en su parte de la mesa"><br><b>LIVE:</b> tiran todos a la vez.</td>
+<td width="50%"><img src="capturas/menu.jpg" alt="El menú con los modos de juego"><br><b>Modos:</b> Clásico, Triple, LIVE y Power.</td>
+</tr>
+</table>
 
 ## Cómo se instala
 
